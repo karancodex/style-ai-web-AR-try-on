@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+}
+
+html, body, :root {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--fg));
+  background: linear-gradient(to bottom, #f9fafb, #ffffff);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-4 py-2 shadow-sm border text-sm font-medium transition;
+}
+.btn-primary { @apply bg-black text-white hover:opacity-90; }
+.btn-ghost { @apply bg-white text-gray-700 border-gray-200 hover:bg-gray-50; }
+.card {
+  @apply rounded-2xl shadow-sm border p-4 bg-white;
+}
+.badge { @apply inline-flex items-center gap-2 text-xs px-2 py-1 rounded-full border; }
+.swatch { @apply w-6 h-6 rounded-full border cursor-pointer; }
